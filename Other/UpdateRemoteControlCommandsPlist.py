@@ -5,6 +5,7 @@
 u为老用户自动同步新的plist，不改变已有的entry设置.
 """
 
+import utils.session
 import sys, os
 import plistlib
 
